@@ -1,9 +1,5 @@
 # Railway-Reservation-System
 
-# Reg No:212225230008
-# Name:AKASH A
-# Date:19/11/2026
-
 
 # AIM:
 To develop the Railway Reservation System using Star UML.
